@@ -84,6 +84,8 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ### Output
+<img width="1600" height="900" alt="ex3" src="https://github.com/user-attachments/assets/e23520d7-30d6-4bce-99a9-3d8ab595ae8b" />
+
 
 
 ### Viva-Voce Questions
